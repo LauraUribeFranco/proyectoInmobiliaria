@@ -1,7 +1,7 @@
 /**
  * @format
  */
-
+import 'react-native-gesture-handler'; //se agrega este import para que funcione el react navigation
 import { AppRegistry } from 'react-native';
 import App from './App';
 import { name as appName } from './app.json';
