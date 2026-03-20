@@ -4,7 +4,7 @@ import {SafeAreaView} from 'react-native-safe-area-context';
 
 //importar la data de los inmuebles
 
-import {tipoPropiedades} from '../Data/propiedades';
+import {tipoPropiedades, ubicaciones} from '../Data/propiedades';
 
 
 const HomeScreen = () => {
